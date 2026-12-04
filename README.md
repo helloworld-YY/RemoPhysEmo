@@ -3,7 +3,8 @@
 This repository contains the official implementation and dataset introduction for the paper **"RemoPhysEmo: A multimodal emotion dataset with remotely sensed physiological signals via video and radar"**.
 
 > [!NOTE]
-> Thank you for your interest in our dataset! We've received your emails and will reply with the download link as soon as it's ready.
+> Thank you for your interest in our dataset!
+> We accept applications only from individuals who hold a permanent position at a university or research institution. Students and postdoctoral researchers should attach the license agreement signed by their supervisor and include a link to their supervisor’s academic homepage in the same email. Thank you for your understanding.
 > Other relevant research can be found in our [group homepage](https://xiaobaili-uhai.github.io/).
 
 ## 📖 Dataset Description
